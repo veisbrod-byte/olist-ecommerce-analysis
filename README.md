@@ -1,4 +1,5 @@
 # Brazilian E-commerce Data Analysis | Olist
+[Open the analysis notebook](./olist_eda.ipynb)
 
 ## Project Overview
 
